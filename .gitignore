@@ -1,0 +1,26 @@
+# Entornos y credenciales
+.env
+*.pem
+*.key
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos crudos y respaldos pesados
+backups_raw_data/
+*.csv
+*.parquet
+*.zip
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
